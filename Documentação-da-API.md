@@ -5,6 +5,7 @@ Endpoints referenteces aos links.
 ## [Criar link]('#criar_link') 
 ##### Descrição
 Recebe uma URL, faz uma requisição HTTP para mesma e retorna o seu conteúdo em texto.
+### Path:
 ```
 POST /links
 ```
@@ -27,6 +28,8 @@ Carregar, fechar novo
 ## [Buscar links por palavra chave]('#buscar_por_palavra_chave') 
 ##### Descrição
 Recebe uma palavra chave por parâmetro e retorna todos os sites que contenham essa palavra (Em ordem de similaridade).
+
+### Path:
 ```
 GET /links
 ```
