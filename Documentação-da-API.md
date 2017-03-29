@@ -1,6 +1,6 @@
 # Documentação da API
 
-# [Links]('#links')
+# [Links]('/#links')
 Endpoints referenteces aos links.
 ## [Criar link]('#criar_link') 
 ##### Descrição
